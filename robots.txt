@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://mybankmodel.netlify.app/sitemap.xml
+
+# Disallow any potential API endpoints or private paths
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+# Crawl-delay (optional, uncomment if needed)
+# Crawl-delay: 1
