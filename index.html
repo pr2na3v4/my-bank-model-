@@ -10,22 +10,22 @@
   <meta name="author" content="My Bank Model">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#2563EB">
-  <link rel="canonical" href="https://mybankmodel.app/">
+  <link rel="canonical" href="https://mybankmodel.netlify.app/">
 
   <!-- ============== OPEN GRAPH ============== -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="My Bank Model — AI Customer Churn Prediction for Banks">
   <meta property="og:description" content="Instant, explainable churn predictions for banking teams. Powered by logistic regression and a FastAPI backend.">
-  <meta property="og:url" content="https://mybankmodel.app/">
+  <meta property="og:url" content="https://mybankmodel.netlify.app/">
   <meta property="og:site_name" content="My Bank Model">
-  <meta property="og:image" content="https://mybankmodel.app/assets/og-cover.png">
+  <meta property="og:image" content="https://mybankmodel.netlify.app/assets/og-cover.svg">
   <meta property="og:locale" content="en_US">
 
   <!-- ============== TWITTER CARD ============== -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="My Bank Model — AI Customer Churn Prediction for Banks">
   <meta name="twitter:description" content="Instant, explainable churn predictions for banking teams. Powered by logistic regression and a FastAPI backend.">
-  <meta name="twitter:image" content="https://mybankmodel.app/assets/og-cover.png">
+  <meta name="twitter:image" content="https://mybankmodel.netlify.app/assets/og-cover.svg">
 
   <!-- ============== ICONS / FONTS ============== -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -41,12 +41,10 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "My Bank Model",
-    "url": "https://mybankmodel.app/",
-    "logo": "https://mybankmodel.app/assets/logo.svg",
+    "url": "https://mybankmodel.netlify.app/",
     "description": "My Bank Model is an AI-powered customer churn prediction platform for banks, built on a logistic regression model served via FastAPI.",
     "sameAs": [
-      "https://github.com/",
-      "https://www.linkedin.com/"
+      "https://github.com/pr2na3v4/my-bank-model-"
     ]
   }
   </script>
@@ -367,7 +365,11 @@
 
             <div class="result-error" id="resultError" hidden role="alert">
               <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <circle cx="20" cy="20" r="18" stroke="#DC2626" stroke-width="2"/>
+                <path d="M20 12v10M20 27v.5" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
               </svg>
+              <p id="resultErrorText">Something went wrong.</p>
+              <button class="btn btn-ghost btn-sm" id="retryBtn" type="button">Try again</button>
             </div>
           </div>
         </div>
